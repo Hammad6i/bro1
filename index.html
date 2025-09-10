@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Jiger — </title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-blur"></div>
+
+  <header class="topbar">
+    <div class="logo">SARMAD</div>
+    <nav>
+      <button class="nav-btn" data-target="home">Home</button>
+      <button class="nav-btn" data-target="timeline">Timeline</button>
+      <button class="nav-btn" data-target="vault">Secret Vault</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- HOME (page 1) -->
+    <section id="home" class="page active">
+      <h1 class="neon-title">For My <span class="accent">Jiger</span></h1>
+      <p class="subtitle">A little thing to see you happy — made with ❤️ for my bro.</p>
+
+      <div class="card">
+        <h2>You're My Brother </h2>
+        <div class="row">
+          <input id="nameInput" type="text" placeholder="Type your jiger's name..." />
+          <select id="vibe">
+            <option value="epic">Epic</option>
+            <option value="funny">Funny</option>
+            <option value="deep">Deep</option>
+          </select>
+          <button id="genBtn" class="accent-btn">Generate</button>
+        </div>
+        <div id="genResult" class="result">Your message will appear here.</div>
+      </div>
+
+      <div class="row small-cta">
+        <button class="ghost" data-target="timeline">See Timeline</button>
+        <button class="ghost" data-target="vault">Open Vault</button>
+      </div>
+    </section>
+
+    <!-- TIMELINE (page 2) -->
+    <section id="timeline" class="page">
+      <h2 class="neon-title small">Friendship Timeline</h2>
+      <div class="timeline">
+        <div class="t-item"><span class="dot"></span><div><b>First Meet</b><div class="muted">The day everything changed.</div></div></div>
+        <div class="t-item"><span class="dot"></span><div><b>Roadtrip</b><div class="muted">Nothing.</div></div></div>
+        <div class="t-item"><span class="dot"></span><div><b>Inside Joke</b><div class="muted">The code only we understand.</div></div></div>
+      </div>
+
+      <div class="card">
+        <h3>Leave a memory</h3>
+        <input id="memInput" placeholder="Write short memory..." />
+        <button id="addMem" class="accent-btn">Add</button>
+        <div id="memList" class="memlist"></div>
+      </div>
+
+      <div class="row small-cta">
+        <button class="ghost" data-target="home">Back Home</button>
+        <button class="ghost" data-target="vault">Open Vault</button>
+      </div>
+    </section>
+
+    <!-- VAULT (page 3) -->
+    <section id="vault" class="page">
+      <h2 class="neon-title small">Secret Vault 🔐</h2>
+      <div class="card">
+        <p class="muted">Type the secret code to unlock the Fact.</p>
+        <input id="vaultInput" type="password" placeholder="Enter secret code..." />
+        <button id="unlockBtn" class="accent-btn">Unlock Vault</button>
+        <div id="vaultMsg" class="result muted">—</div>
+        <div id="vaultContent" class="vault-content" style="display:none">
+          <h3>Unlocked! 🎉</h3>
+          <p>This is deep and fact  message:</p>
+          <div class="vault-box">Tu mera asli jiger hai — hamesha saath!
+            Duniya tere khilaf hojye gi me nhi😎
+          </div>
+          <button id="shareBtn" class="accent-btn">Celebrate 🎊</button>
+        </div>
+      </div>
+
+      <div class="row small-cta">
+        <button class="ghost" data-target="home">Back Home</button>
+        <button class="ghost" data-target="timeline">Timeline</button>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    Made By Hammad Khan ♥ — .
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
